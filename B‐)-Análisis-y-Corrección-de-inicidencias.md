@@ -32,9 +32,23 @@ El nombre del paquete org.ASEE.DBAccess no sigue las convenciones de nomenclatur
 
 Se detecta que hay un bloque de código comentado que debería ser eliminado. Este mensaje puede generar confusión para otros desarrolladores sobre si ese código debería ser utilizado o si es obsoleto, además, aumenta la complejidad visual del archivo, haciendo que el código sea menos legible, y como el control de versiones (como Git) ya almacena el historial de cambios, por lo que no es necesario mantener el código comentado dentro del archivo.
 
+**Incidencia 3: Replace this use of System.out by a logger.**
 
+![image](https://github.com/user-attachments/assets/5a49b3c2-1740-4cb6-8eb4-570846d94532)
 
+Se indica que el uso de System.out.println en el método dbConectar() de la clase UsersAccess.java es una mala práctica. En aplicaciones reales, especialmente en entornos de producción, no se debe utilizar System.out.println para registrar mensajes de depuración o eventos, ya que:
 
+-No ofrece flexibilidad para configurar niveles de registro (info, debug, warn, error, etc.).
+
+-No permite redirigir los registros a archivos o sistemas centralizados de gestión de logs.
+
+-Puede causar problemas de rendimiento si se abusa de su uso.
+
+**Incidencia 4: Use indentation to denote the code conditionally executed by this "if".**
+
+![image](https://github.com/user-attachments/assets/75f50b48-2f6b-416e-bc01-8c6e7b65bd3a)
+
+Se detecta que el código posterior al if no está claramente delimitado por llaves {} y, además, la indentación no refleja adecuadamente las intenciones del código. Esto puede llevar a confusión y errores, ya que parece que líneas como user.setWatchedVideos(...) no dependen del bloque condicional if.
 
 ## Correcciones
 
@@ -50,8 +64,17 @@ En este incidencia, el bloque comentado que se encuentra entre las líneas 156 y
 
 
 **Resolución incidencia 3:**
+Se usará una librería de registro estándar como java.util.logging y se utilizará el método LOGGER.info:
+
+![image](https://github.com/user-attachments/assets/660552da-9389-4bd3-a8a4-823ddc789f96)
+
+
 
 **Resolución incidencia 4:**
+Se encapsulará el código condicional con las llaves {} para segurar que todas las líneas que deben ser ejecutadas incondicionalmente queden correctamente incluidas dentro del bloque if:
+
+![image](https://github.com/user-attachments/assets/b9551411-5a1b-4d33-86eb-bda32c009ffc)
+
 
 
 

@@ -22,7 +22,32 @@ El proceso que se va a seguir consistirá en la elección de al menos 4 incidenc
 
 **Incidencia 1: Rename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.**
 
+![image](https://github.com/user-attachments/assets/58ea4456-075f-44a3-87bc-db7bbb42a7cb)
+
+El nombre del paquete org.ASEE.DBAccess no sigue las convenciones de nomenclatura estándar definidas en la guía de estilo de Java. Según la regla (representada aquí por la expresión regular ^[a-z_]+(\.[a-z0-9_]+)*$), los nombres de los paquetes deben estar en letras minúsculas, y las palabras deben separarse por puntos (.). Esto asegura la consistencia y evita posibles conflictos en nombres de paquetes cuando el código se integra con otros proyectos.
+
+
+
+
+
+
 
 ## Correcciones
+
+**Resolución incidencia 1:**
+Se cambiará el nombre del paquete de org.ASEE.DBAccess a un formato que siga las convenciones estándar: package org.asee.dbaccess; 
+
+![image](https://github.com/user-attachments/assets/1acda708-eac8-4105-8361-07527a0ded54)
+
+**Resolución incidencia 2:**
+
+**Resolución incidencia 3:**
+
+**Resolución incidencia 4:**
+
+
+
+
+
 
 # Análisis final

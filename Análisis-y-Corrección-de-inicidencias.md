@@ -26,7 +26,11 @@ El proceso que se va a seguir consistirá en la elección de al menos 4 incidenc
 
 El nombre del paquete org.ASEE.DBAccess no sigue las convenciones de nomenclatura estándar definidas en la guía de estilo de Java. Según la regla (representada aquí por la expresión regular ^[a-z_]+(\.[a-z0-9_]+)*$), los nombres de los paquetes deben estar en letras minúsculas, y las palabras deben separarse por puntos (.). Esto asegura la consistencia y evita posibles conflictos en nombres de paquetes cuando el código se integra con otros proyectos.
 
+**Incidencia 2: This block of commented-out lines of code should be removed.**
 
+![image](https://github.com/user-attachments/assets/e1323856-681b-497e-a28a-612970f95801)
+
+Se detecta que hay un bloque de código comentado que debería ser eliminado. Este mensaje puede generar confusión para otros desarrolladores sobre si ese código debería ser utilizado o si es obsoleto, además, aumenta la complejidad visual del archivo, haciendo que el código sea menos legible, y como el control de versiones (como Git) ya almacena el historial de cambios, por lo que no es necesario mantener el código comentado dentro del archivo.
 
 
 
@@ -40,6 +44,10 @@ Se cambiará el nombre del paquete de org.ASEE.DBAccess a un formato que siga la
 ![image](https://github.com/user-attachments/assets/1acda708-eac8-4105-8361-07527a0ded54)
 
 **Resolución incidencia 2:**
+En este incidencia, el bloque comentado que se encuentra entre las líneas 156 y 163 de la clase UsersAccess.java deberá ser eliminado para resolver dicha incidencia.
+
+![image](https://github.com/user-attachments/assets/b6a7d345-5eb3-4509-9d97-987aed963fe5)
+
 
 **Resolución incidencia 3:**
 

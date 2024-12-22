@@ -2,7 +2,7 @@
 
 Una vez corregidos los errores y realizado el commit se volverá a compilar el proyecto con los resultados enviados a SonarCloud a través del main.yml configurado previamente. Se añadirá un commit a la rama main y la rama fix/ donde se llevará a cabo este proceso.
 
-![image](https://github.com/user-attachments/assets/f50c48b1-aa91-48b6-b52c-b95c119393c8)
+![image](https://github.com/user-attachments/assets/fb35829e-e7bd-4f9f-bfcb-edc6aeb4cc28)
 
 **Nota:** Cabe destacar que el archivo main.yml presentaba un error de sintaxis a la hora de realizar los commits a la rama fix y tras el despite y la corrección de este archivo se ha ejecutado y compilado correctamente la rama main.
 

@@ -9,4 +9,4 @@ Una vez corregidos los errores y realizado el commit se volverá a compilar el p
 # Ramas y commits
 
 **Nota:** Se ha realizado en primer lugar merge con la rama main del proyecto grupal entregado en la práctica anterior ya que por defecto se ha seleccionado la rama de dicho proyecto y no el individual. Detectado el error se ha vuelto a cambiar y corregir código para poder realizar commits y en consecuencia merge con la rama main del repositorio creado exclusivamente para corregir incidencias.
-![image](https://github.com/user-attachments/assets/44f720c7-344c-4334-af29-743d9927c344)
+![image](https://github.com/user-attachments/assets/e683667a-cf04-4f12-9005-d3360150a99c)

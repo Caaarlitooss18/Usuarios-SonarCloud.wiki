@@ -76,9 +76,30 @@ Se encapsulará el código condicional con las llaves {} para segurar que todas 
 ![image](https://github.com/user-attachments/assets/b9551411-5a1b-4d33-86eb-bda32c009ffc)
 
 
-
-
-
-
-
 # Análisis final
+
+Estado del Análisis:
+
+El análisis muestra un estado Failed (fallido). Esto significa que el proyecto no cumple con alguna(s) de las condiciones de calidad definidas en el perfil de calidad configurado en SonarCloud. Estas condiciones pueden incluir umbrales para duplicación de código, cobertura de pruebas, o el número de nuevas incidencias.
+
+Cambios en las Incidencias:
+
+**19 Fixed Issues:** Se han corregido 19 incidencias previas, lo cual es un avance positivo.
+
+**+25 New Issues:** Sin embargo, han aparecido 25 nuevas incidencias tras los cambios realizados. Esto indica que los ajustes introdujeron problemas adicionales que deben ser revisados.
+
+Líneas de Código:
+
+Se eliminaron 2 líneas de código, pero esto no parece haber sido suficiente para mejorar el análisis global del proyecto.
+
+![image](https://github.com/user-attachments/assets/f17ebe5a-18c8-4653-9abc-0feab05358e9)
+
+![image](https://github.com/user-attachments/assets/f33b148a-2181-42c0-8444-4e81579da1b4)
+
+El análisis resulta fallido debido a que no cumple las condiciones de Sonar de Quality Gate. 
+
+En el resumen del ánalisis se especifican una serie de parámetros: 
+
+![image](https://github.com/user-attachments/assets/8157b350-ec69-4a2e-88fc-b44bbe0021cf)
+
+El análisis del código muestra 1 incidencia de seguridad y 24 incidencias de fiabilidad, lo que representa problemas críticos que deben ser atendidos. En cuanto a mantenibilidad, hay 227 incidencias, aunque esta métrica está calificada como aceptable ("A"). La cobertura de código es 0%, lo que significa que no hay pruebas unitarias configuradas para validar el comportamiento del proyecto en 1.2k líneas. La duplicación de código alcanza un 6.7%, distribuidas en 3.5k líneas, lo que puede afectar la calidad y la mantenibilidad a largo plazo.
